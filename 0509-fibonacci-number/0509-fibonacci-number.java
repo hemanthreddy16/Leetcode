@@ -9,10 +9,5 @@ class Solution {
         return a+b;
         
     }
-    public static void main(String[]args){
-        Scanner sc=new Scanner(System.in);
-        int n=sc.nextInt();
-        Solution obj=new Solution();
-        System.out.print(obj.fib(n));
-    }
+   
 }
